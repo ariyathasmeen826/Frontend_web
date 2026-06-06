@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            padding: 20px;
+        }
+        form{
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        label{
+            display: block;
+            margin-bottom: 5px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        select{
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        input[type="submit"]{
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover{
+            background-color: #45a049;
+        }   
+        </style>
+</head>
+<body>
+    <h1>Register</h1>
+    <form >
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required>
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+        <label for="phone">Phone Number:</label>
+        <input type="text" id="phone" onblur="validatePhone()" name="phone" required>
+        <br><br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+        <br><br>
+        <label for="date">Date:</label>
+        <input type="date" id="date" name="date" required>
+        <br><br>
+        <label for="event">Event:</label>
+        <select id="event" name="event" onchange="showEventDetails()">
+            <option value="event1">Cubbling</option>
+            <option value="event2">Pool Party</option>
+            <option value="event3">Food Festival</option>
+        </select>
+        <h3>Event Fee:</h3>
+        <p id="fee">Select an event to see its fee.</p>
+        <br><br>
+        <label for="messages">Messages:</label>
+        <textarea id="messages" onkeyup="countCharacters()" name="messages" rows="4" cols="50"></textarea>
+        <br><br>
+        <input type="submit" onclick="showResult()" value="Register"> 
+        <br><br>
+        <script>
+            function showResult() {
+                alert("Registration successful!");
+            }
+            function validatePhone(){
+                const phone = document.getElementById("phone").value;
+                if (phone.length !== 10) {
+                    alert("Phone number should be 10 digits long.");
+                }
+            }
+            function showEventDetails() {
+                const eventSelect = document.getElementById("event");
+                if (eventSelect.value === "event1") {
+                    document.getElementById("fee").innerHTML ="1200";
+                } else if (eventSelect.value === "event2") {
+                    document.getElementById("fee").innerHTML ="1000";
+                } else if (eventSelect.value === "event3") {
+                    document.getElementById("fee").innerHTML ="1500";
+                }
+            }
+            function countCharacters() {
+                const messages = document.getElementById("messages").value;
+                const charCount = messages.length;
+                alert("Character count: " + charCount);
+            }
+            </script>
+        <br><br/>
+        <a href="index.html" class="register">Back to Home</a>
+       
+
+    </form>
+</body>
+</html>

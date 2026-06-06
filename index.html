@@ -4,127 +4,99 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
-    <style>
-        * {
-            font-family: 'Times New Roman', Times, serif;
-        }
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 
-        body {
-            background-color: rgb(243, 241, 233);
-        }
-
-        .header {
-            display: flex;
-            align-items: center;
-        }
-
-        .header img {
-            width: 150px;
-            height: 100px;
-            border-radius: 10px;
-        }
-
-        .title-section h1 {
-            margin: 0;
-        }
-
-        .tagline {
-            margin: 0;
-            font-size: 14px;
-            font-style: italic;
-            color: rgb(24, 23, 23);
-        }
-
-
-        .para {
-            text-align: center;
-            margin-top: 50px;
-        }
-
-        .card {
-            height: 300px;
-            border: 1px solid #161515;
-            text-align: center;
-        }
-
-        .card-title {
-            font-weight: bold;
-        }
-
-        .banner {
-            height: 300px;
-            background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f');
-            background-size: cover;
-            background-position: center;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            color: white;
-            font-size: 2rem;
-            font-weight: bold;
-        }
-
-        .feedback {
-            background-color: #5c5656;
-            color: white;
-            padding: 20px;
-            margin: 50px;
-            text-align: left;
-            border-radius: 10px;
-            border: 1px solid #161515;
-        }
-    </style>
 </head>
 
 <body>
-    <div class="header">
-        <img src="https://www.jootoor.com/wp-content/uploads/2025/03/Famous-Logo-Designers-1024x535.jpg"
-            alt="logo">
-
-        <div class="title-section ms-3">
-            <h1 style="font-size:3em;">Milton's World</h1>
-            <p class="tagline">Your one-stop destination for learning and growth.</p>
-        </div>
-    </div>
-
-    <hr>
-
-    <!-- Navigation -->
-    <nav class="p-2" style="background-color: rgb(66,56,56);">
-        <a href="/task/index.html" class="btn text-light">Home</a>
-        <a href="/task/course.html" class="btn text-light">Courses</a>
-        <a href="/task/about.html" class="btn text-light">About</a>
-        <a href="/task/contact.html" class="btn text-light">Contact</a>
-        <a href="/task/login.html" class="btn text-light">Login</a>
+    <!--Header-->
+    <h1 style="color:red;">Local Community Event Portal</h1>
+    <!--Navigation-->
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#contact">Contact</a>
+        <a href="help.html" target="_blank"> Help</a>
     </nav>
+    <section id="events">
+        <h3>Events</h3>
+        <p>Event Page is about events </p>
+    </section>
+    <section id="home">
+        <h3>Home</h3>
+        <p>Home Page is about home </p>
+    </section>
+    <section id="contact">
+        <h3>Contact</h3>
+        <p>Contact Page is about contact </p>
+    </section>
+    <!--Main-->
+    <div id="welcomeBanner">
+        <h1>Welcome to our Website</h1>
+        <p>A new and exciting <span style="color: red; font-family: 'Arial Narrow Bold';">Offer!! Offer!!</span>
+            Get 50% off on all our products for a limited time only. Don't miss out on this amazing deal!</p>
 
-    <hr>
-    <hero class="para">
-        <div class="banner">
-            <h1>Learn Today, Lead Tomorrow</h1>
-            <br>
-        </div>
-        <br>
-        <CENTER><a href="/task/course.html" class="btn btn-dark">Explore Courses</a></CENTER>
-    </hero>
-    <br><br>
-
-    <div class="feedback">
-        <h2 style="text-decoration: underline;">What Our Students Say</h2>
-        <p>"This course helped me gain valuable skills in web development!"</p>
-        <p>"The instructors were knowledgeable and supportive throughout the course."</p>
-        <p>"I highly recommend this course to anyone looking to enhance their data science skills."</p>
-
+        <p class="highlight">
+            Today's event
+        </p>
     </div>
-    <footer class="text-center p-3" style="background-color: rgb(66, 56, 56); color: white;">
-        &copy; 2024 Milton's World. All rights reserved.
-        email: info@miltonsworld.com | phone: +123 456 789 | address: somewhere in telengana ,india
-        <br>
-        <a href="#" class="text-light">Privacy Policy</a> | <a href="#" class="text-light">Terms of Service</a>
-    </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-</body>
+    <table border="10px" class="table" cellspacing="10px" cellpadding="20px" bgcolor="lightblue" width="100%">
+        <tr>
 
+            <td>Clubbingl</td>
+            <td>Pool Party</td>
+            <td>Food Fest</td>
+        </tr>
+        <tr>
+            <div class="reg">
+            <td><img title="Casual & Fun yess" ondblclick="enlargeImage(this)" id="img1" src="C:\HTMLDemo\a.jfif"
+                    alt="Image 1" width="300px" height="200px"><br><br>Casual & Fun
+                <br><br><a href="register.html" class="register">Register</a>
+            </td>
+            <td><img title="For Cool Summer yess" ondblclick="enlargeImage(this)" id="img2" src="C:\HTMLDemo\b.jfif"
+                    alt="Image 2" width="300px" height="200px"><br><br>For Cool Summer
+                <br><br><a href="register.html" class="register">Register</a>
+            </td>
+            <td><img title="For Food Lovers yess" ondblclick="enlargeImage(this)" id="img3" src="C:\HTMLDemo\c.jfif"
+                    alt="Image 3" width="300px" height="200px"><br><br>For Food Lovers
+                <br><br><a href="register.html" class="register">Register</a>
+            </td>
+            </div>
+        </tr>
+    </table>
+    <h2>Event Promo Video</h2>
+
+    <video width="500" controls oncanplay="videoReady()">
+
+        <source src="promo.mp4" type="video/mp4">
+
+    </video>
+    <br><br>
+    <h2>blah blah</h2>
+    <button onclick="getCurrentPosition()" class="loc">Find Nearby Events</button>
+    <script>
+        function enlargeImage(img) {
+            img.style.width = "400px";
+            img.style.height = "400px";
+        }
+        function videoReady() {
+
+            alert("Video ready to play");
+
+        }
+        /*function getCurrentPosition(){
+            if(navigator.geolocation){
+                navigator.geolocation.getCurrentPosition(function(position){
+                    alert("Latitude: " + position.coords.latitude + "\nLongitude: " + position.coords.longitude);
+                });
+            }
+            
+        } */
+    </script>
+    <!--Footer-->
+
+
+
+</body>
 </html>

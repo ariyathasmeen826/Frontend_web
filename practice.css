@@ -1,0 +1,70 @@
+.anibox{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(181, 83, 83);
+    border: 1px solid black;
+    animation-name: ani;
+    animation-duration: 4s;
+    animation-iteration-count: 3;
+    animation-fill-mode:backwards;
+    position: relative;
+    transition: all 2s;
+
+}
+@keyframes ani {
+    0%{
+        background-color: rgb(222, 87, 87);
+    }
+    50%{
+        background-color: rgb(9, 9, 218);
+        border-radius: 50px;
+        left: 150px;
+    }  
+    100%{
+        background-color: rgb(94, 218, 94);
+        border-radius: 100px;
+        bottom: 150px;
+    }
+}
+.anibox2{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(181, 83, 83);
+    border: 1px solid black;
+    animation-name: anii;
+    animation-duration: 4s;
+    animation-iteration-count: 3;
+    animation-fill-mode:backwards;
+    position: relative;
+    transition: all 2s;
+}
+@keyframes anii {
+    0%{
+        background-color: rgb(51, 246, 194);
+        transform: translateX(0) rotate(0);
+    }
+    50%{
+        background-color: rgb(6, 6, 84);
+        border-radius: 50px;
+        transform: translateX(500px)    rotate(145deg);
+    }  
+    100%{
+        background-color: rgb(210, 27, 186);
+        border-radius: 100px;
+        transform: translateX(1500px)     rotate(360deg);
+    }
+}
+.transbox{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(196, 232, 77);
+    border: 1px solid black;
+    transition: all 2s;
+}
+
+.anibox:hover{
+    margin-left: 100px;
+    background-color: rgb(232, 51, 163);
+    transform:scale(bottom left);
+    transform: rotate(145deg);
+}
